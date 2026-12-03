@@ -1,19 +1,18 @@
-const input: string = "SWISS";
-let output: string = "";
+const word: string = "RAMARAO";
+let non_repeat_char: string = "";
 
-for(let i = 0; i < input.length; i++){
-
+for(let i = 0; i < word.length; i++){
 
     let count: number = 0;
-    for(let j = 0; j < input.length; j++){
-        if(input[i] === input[j])
+    for(let j = 0; j < word.length; j++){
+        if(word[i] === word[j])
             count++;
     }
 
     if(count === 1){
-        output = input[i]!
+        non_repeat_char = word[i]!;
         break;
     }
 }
 
-console.log(output)
+console.log("First non repeating character: ", non_repeat_char);

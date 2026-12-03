@@ -1,10 +1,10 @@
-const sentence: string = "I am an Automation Test Engineer";
-const words: string[] = sentence.split(" "); 
+const input_sentence: string = "I am a Green Samurai Ranger from Ninja Strom";
+const split_into_words: string[] = input_sentence.split(" ");
 
 let reversed_sentence: string = "";
 
-for(let i = words.length - 1; i >= 0; i--){
-    reversed_sentence += words[i] + " ";
+for(let i = split_into_words.length - 1; i >= 0; i--){
+    reversed_sentence+=split_into_words[i] + " ";
 }
 
-console.log(reversed_sentence)
+console.log(reversed_sentence);

@@ -1,10 +1,10 @@
-const input: string = "DIOXIDE";
-const freq:{[key:string]: number} = {};
+const input_data: string = "INDEPENDENCE";
+const freq_char: {[key: string]: number} = {};
 
-for(const char of input){
-    freq[char] = (freq[char] || 0) + 1;
+for(const character of input_data){
+    freq_char[character] = (freq_char[character] || 0) + 1;
 }
 
-for(const char in freq){
-    console.log(char +":"+ freq[char]);
+for(const character in freq_char){
+    console.log(character +":"+ freq_char[character]);
 }

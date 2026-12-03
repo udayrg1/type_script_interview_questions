@@ -1,11 +1,12 @@
-const sentence: string = "The quick brown fox jumps over the lazy dog while the lazy dog watches the quick brown fox";
-const words: string[] = sentence.split(" ");
-const freq:{[key: string]: number} = {};
+const input: string = "Quality matters in software development because quality improves customer satisfaction and software quality builds customer trust"
+const words:string[] = input.toLowerCase().split(" ");
+const frequency: {[key: string]: number} = {};
+
 
 for(const word of words){
-    freq[word] = (freq[word] || 0) + 1;
+    frequency[word] = (frequency[word] || 0) + 1;
 }
 
-for(const word in freq){
-    console.log(word +":"+ freq[word]);
+for(const word in frequency){
+    console.log(word +":"+ frequency[word]);
 }
