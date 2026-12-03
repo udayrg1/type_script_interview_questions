@@ -1,4 +1,4 @@
-const word: string = "RAMARAO";
+const word: string = "MINIMUM";
 let non_repeat_char: string = "";
 
 for(let i = 0; i < word.length; i++){

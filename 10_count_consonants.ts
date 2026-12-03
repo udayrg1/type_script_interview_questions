@@ -1,4 +1,4 @@
-const input:string = "Uday Kumar";
+const input:string = "Test Engineer";
 const vowels: string = "aeiou";
 
 let consonant_count: number = 0;
